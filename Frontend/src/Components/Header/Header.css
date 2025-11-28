@@ -17,11 +17,6 @@
         background-color: rgb(0, 0, 0);
         transition: 0.7s ease-in-out;
     }
-    .header-contents h2
-    {
-        transform: translate(-20px, -20px);
-        transition: 0.7s ease-in-out;
-    }
 }
 
 .header-contents
